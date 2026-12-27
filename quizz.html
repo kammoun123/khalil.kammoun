@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quizz | Khalil Kammoun</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<p class="logo">Khalil Kammoun</p>
+<nav aria-label="Menu principal"><a href="index.html">Accueil</a><a href="parcours.html">Parcours</a><a href="competences.html">Compétences</a><a href="stages.html">Stages</a><a href="manifestations.html">Événements</a><a href="matieres.html">Matières</a><a href="passions.html">Passions</a><a href="quizz.html" aria-current="page">Quizz</a><a href="contact.html">Contact</a><a href="temoignage.html">Témoignage IIT</a></nav>
+</header>
+<main>
+<h1>Quizz : web et JavaScript</h1>
+<p>Répondez aux 12 questions puis cliquez sur Valider pour voir votre note.</p>
+<form id="quizz">
+<fieldset><legend>1. Que signifie HTML ?</legend><label><input type="radio" name="q0" value="0"> HyperText Markup Language</label><label><input type="radio" name="q0" value="1"> High Tech Modern Language</label><label><input type="radio" name="q0" value="2"> Home Tool Markup Language</label></fieldset>
+<fieldset><legend>2. Quelle balise est sémantique ?</legend><label><input type="radio" name="q1" value="0"> &lt;div&gt;</label><label><input type="radio" name="q1" value="1"> &lt;nav&gt;</label><label><input type="radio" name="q1" value="2"> &lt;span&gt;</label></fieldset>
+<fieldset><legend>3. Quelle balise sert à créer un lien ?</legend><label><input type="radio" name="q2" value="0"> &lt;a&gt;</label><label><input type="radio" name="q2" value="1"> &lt;link&gt;</label><label><input type="radio" name="q2" value="2"> &lt;href&gt;</label></fieldset>
+<fieldset><legend>4. Quel fichier contient le style d'un site ?</legend><label><input type="radio" name="q3" value="0"> .js</label><label><input type="radio" name="q3" value="1"> .css</label><label><input type="radio" name="q3" value="2"> .php</label></fieldset>
+<fieldset><legend>5. Comment commente-t-on une ligne en JavaScript ?</legend><label><input type="radio" name="q4" value="0"> // commentaire</label><label><input type="radio" name="q4" value="1"> &lt;!-- commentaire --&gt;</label><label><input type="radio" name="q4" value="2"> # commentaire</label></fieldset>
+<fieldset><legend>6. Quelle fonction affiche une boîte de message ?</legend><label><input type="radio" name="q5" value="0"> write()</label><label><input type="radio" name="q5" value="1"> alert()</label><label><input type="radio" name="q5" value="2"> print()</label></fieldset>
+<fieldset><legend>7. Quel mot-clé déclare une variable ?</legend><label><input type="radio" name="q6" value="0"> var</label><label><input type="radio" name="q6" value="1"> int</label><label><input type="radio" name="q6" value="2"> dim</label></fieldset>
+<fieldset><legend>8. Quel opérateur compare valeur ET type ?</legend><label><input type="radio" name="q7" value="0"> ==</label><label><input type="radio" name="q7" value="1"> =</label><label><input type="radio" name="q7" value="2"> ===</label></fieldset>
+<fieldset><legend>9. Quel attribut relie un script externe ?</legend><label><input type="radio" name="q8" value="0"> href</label><label><input type="radio" name="q8" value="1"> src</label><label><input type="radio" name="q8" value="2"> link</label></fieldset>
+<fieldset><legend>10. Quelle propriété CSS change la couleur de fond ?</legend><label><input type="radio" name="q9" value="0"> background-color</label><label><input type="radio" name="q9" value="1"> color</label><label><input type="radio" name="q9" value="2"> font-color</label></fieldset>
+<fieldset><legend>11. Quelle balise affiche une image ?</legend><label><input type="radio" name="q10" value="0"> &lt;img&gt;</label><label><input type="radio" name="q10" value="1"> &lt;picture&gt;</label><label><input type="radio" name="q10" value="2"> &lt;image&gt;</label></fieldset>
+<fieldset><legend>12. JavaScript est du Java.</legend><label><input type="radio" name="q11" value="0"> Vrai</label><label><input type="radio" name="q11" value="1"> Faux</label></fieldset>
+<button type="button" id="valider">Valider</button>
+<button type="reset">Recommencer</button>
+</form>
+<section id="resultat" aria-live="polite"></section>
+</main>
+<footer><p>&copy; 2026 Khalil Kammoun – Mini-projet Programmation Web I – IIT, 1<sup>ère</sup> année GI</p></footer>
+<script src="js/quizz.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
